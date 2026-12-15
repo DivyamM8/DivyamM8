@@ -9,6 +9,4 @@ I build projects to learn how things work, and share them in case they help some
 
 Python · TypeScript · C# · SQL · Flask · FastAPI · React · Docker · Git · Linux
 
-### Contact
-
 [LinkedIn](https://www.linkedin.com/in/divyam-misser-565797353/)
