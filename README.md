@@ -5,8 +5,3 @@ I build projects to learn how things work, and share them in case they help some
 
 **Interests:** digital forensics · incident response · log analysis · application security · Linux
 
-### Tools
-
-Python · TypeScript · C# · SQL · Flask · FastAPI · React · Docker · Git · Linux
-
-[LinkedIn](https://www.linkedin.com/in/divyam-misser-565797353/)
